@@ -45,7 +45,7 @@
     *   在 `.env` 文件中添加以下内容 (示例)：
 
         ```
-        DATABASE_URL=sqlite:///chat.db  # SQLite 数据库文件路径
+        DATABASE_URL=chat.db  # SQLite 数据库文件路径
         SECRET_KEY=your_secret_key_here  # 替换为你的安全密钥
         ```
 
