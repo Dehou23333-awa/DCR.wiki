@@ -33,7 +33,7 @@
 
 ## 🧑‍💻 如何开始
 
-
+[快速开始](https://github.com/Dehou23333-awa/DCR/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B-%F0%9F%9A%80)
 
 ## 🔑 管理员账户
 
